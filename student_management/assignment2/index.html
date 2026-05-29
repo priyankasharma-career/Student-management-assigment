@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo App</title>
+    <link rel="stylesheet" href="assignment2_style.css">
+
+</head>
+<body class="assigment2_body">
+<div class="assigment2_container">
+
+    <h2>Todo List</h2>
+    <input type="text" id="taskInput" placeholder="Enter Task">
+    <button onclick="addTodo()">Add Task</button>
+    <small id="taskError" style="color:red;"></small>
+
+     <div id="editSection" style="display:none; margin-top:20px;">
+
+        <h3>Edit Task</h3>
+        <input type="text" id="editTaskInput">
+        <button onclick="updateTask()">Update</button>
+        <button onclick="cancelEdit()">Cancel</button>
+
+    </div>
+
+    <ul id="todoList"></ul>
+
+</div>
+
+<script src="assignment2_script.js"></script>
+
+</body>
+</html>
